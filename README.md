@@ -10,6 +10,7 @@ Basis: Dinis Cruz, 15 Dec 2026 ~00:55 UTC: "Can you create a new session and del
 - capture/chatgpt-2026-12-15/: what Dinis gave (ChatGPT's write-up verbatim, the production guide, source code and diagrams), provenance and per-file hashes. Start with its README.md.
 - cut/v0.1/: our re-cut (draft): new narration, synthesised score and effects, word-by-word captions, intro and credits, landscape and portrait. provenance.md says how it was made and how to rebuild it; build/ holds every script and timing file.
 - cut/v1.0/: the approved version (v0.1 without the draft stamp); its README has Dinis's approval and the hashes; build_visuals.py and render.sh as used for v1.0.
+- cut/v1.0/published.md: where it went live (11:00 UTC 15 Dec 2026: YouTube, Shorts, LinkedIn, Instagram).
 - VAULT.md: where the media is (vault tsioqxzd) and its hashes.
 - site/keys/: the keys that sign commits here.
 
