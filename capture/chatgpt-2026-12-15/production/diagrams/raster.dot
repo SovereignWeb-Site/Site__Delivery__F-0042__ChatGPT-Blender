@@ -1,0 +1,1 @@
+digraph G {graph[bgcolor="transparent",rankdir=TB,pad=.15];node[fontname="DejaVu Sans",style="rounded,filled",shape=box,fillcolor="#d4f3eb",color="#328274",fontcolor="#0b3439"];edge[color="#39767c"];"World triangles"->"Object transforms"->"Camera projection"->"Rasterisation"->"Depth test"->"Materials"->"Shadows and fog"->"RGB pixels";}

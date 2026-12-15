@@ -1,0 +1,119 @@
+{
+ "version": "v0.1",
+ "note": "Film time in seconds (0 = first frame of ChatGPT's film). Each line ends before 'max'. voice: en = en_GB-alan-medium, pt = pt_PT-tugao-medium. 'say' is what the voice is given; 'caption' is what is shown.",
+ "intro": [
+  {
+   "at": 0.6,
+   "voice": "en",
+   "say": "Sagress. A sixty second film, made entirely in code.",
+   "caption": "SAGRES. A 60-second film, made entirely in code."
+  }
+ ],
+ "film": [
+  {
+   "at": 0.5,
+   "max": 5.6,
+   "voice": "en",
+   "say": "Seventeen years ago, Portugal's station on Mars went silent.",
+   "caption": "Seventeen years ago, Portugal's station on Mars went silent."
+  },
+  {
+   "at": 5.9,
+   "max": 9.0,
+   "voice": "en",
+   "say": "So Portugal sent its finest investigator.",
+   "caption": "So Portugal sent its finest investigator."
+  },
+  {
+   "at": 9.15,
+   "max": 11.4,
+   "voice": "en",
+   "say": "The Gahlo de Barsellosh.",
+   "caption": "The Galo de Barcelos."
+  },
+  {
+   "at": 12.0,
+   "max": 15.8,
+   "voice": "en",
+   "say": "The first clue was hard to miss.",
+   "caption": "The first clue was hard to miss."
+  },
+  {
+   "at": 18.4,
+   "max": 22.3,
+   "voice": "en",
+   "say": "Mission control had written the station off.",
+   "caption": "Mission control had written the station off."
+  },
+  {
+   "at": 22.5,
+   "max": 24.0,
+   "voice": "en",
+   "say": "Then we read the door.",
+   "caption": "Then we read the door."
+  },
+  {
+   "at": 24.0,
+   "max": 26.4,
+   "voice": "pt",
+   "say": "Fui ao café. Volto já!",
+   "caption": "Fui ao café. Volto já!"
+  },
+  {
+   "at": 26.5,
+   "max": 29.0,
+   "voice": "en",
+   "say": "Gone for coffee. Back soon.",
+   "caption": "Gone for coffee. Back soon."
+  },
+  {
+   "at": 29.4,
+   "max": 33.2,
+   "voice": "en",
+   "say": "Inside, the whole crew. Alive and well.",
+   "caption": "Inside, the whole crew. Alive and well."
+  },
+  {
+   "at": 33.4,
+   "max": 36.0,
+   "voice": "en",
+   "say": "Watching Benfica against Porto.",
+   "caption": "Watching Benfica against Porto."
+  },
+  {
+   "at": 38.6,
+   "max": 44.6,
+   "voice": "en",
+   "say": "Our investigator ordered a beeka, and a pastel de nata.",
+   "caption": "Our investigator ordered a bica, and a pastel de nata."
+  },
+  {
+   "at": 45.0,
+   "max": 49.8,
+   "voice": "en",
+   "say": "We asked the captain why nobody had answered the radio.",
+   "caption": "We asked the captain why nobody had answered the radio."
+  },
+  {
+   "at": 50.2,
+   "max": 52.7,
+   "voice": "en",
+   "say": "He pointed at the screen.",
+   "caption": "He pointed at the screen."
+  },
+  {
+   "at": 52.9,
+   "max": 56.85,
+   "voice": "en",
+   "say": "One all, ninety plus seven, and the V.A.R. is reviewing.",
+   "caption": "One all, ninety plus seven, and VAR is reviewing."
+  },
+  {
+   "at": 56.9,
+   "max": 60.0,
+   "voice": "en",
+   "say": "Seventeen years. Still checking.",
+   "caption": "Seventeen years. Still checking."
+  }
+ ]
+}

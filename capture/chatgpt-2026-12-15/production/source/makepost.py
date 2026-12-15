@@ -1,0 +1,4 @@
+s=open('post.py').read().replace('1152,486','2304,972').replace("ttf',s)","ttf',2*s)").replace("open('raw/","open('hd/").replace(" t=i/24",""" import os,time
+ while not os.path.exists('hd/'+str(i)) or os.stat('hd/'+str(i)).st_size!=2304*972*3:time.sleep(.25)
+ t=i/24""").replace('d.line(p,(210,232,255),w)','d.line([(2*j,2*k) for j,k in p],(210,232,255),2*w)').replace('Blur(5)','Blur(10)').replace('Blur(17)','Blur(34)').replace('d.text((x,y)','d.text((2*x,2*y)').replace('stroke_width=2','stroke_width=4').replace('36,29,250,67),4','72,58,500,134),8').replace('49,44,57,52','98,88,114,104').replace('x,361,x+427,449','2*x,722,2*x+854,898').replace('x,361,x+4,449','2*x,722,2*x+8,898').replace("if i in (83,494,612,680):a.resize((576,243)).save(str(i)+'.jpg')","if i in (83,186,243,345,494,612,680):a.resize((960,405)).save('v'+str(i)+'.jpg',quality=94)")
+open('hdpost.py','w').write(s)

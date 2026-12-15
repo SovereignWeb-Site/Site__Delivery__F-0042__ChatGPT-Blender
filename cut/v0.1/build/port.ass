@@ -1,0 +1,228 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter SemiBold,64,&H00FFFFFF,&H00FFFFFF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,60,60,0,1
+Style: Lab,Inter SemiBold,30,&H00C4D65E,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Big,Inter Bold,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Chap,Inter Medium,30,&H00B4A096,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Stamp,Inter Medium,26,&H00B4A096,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,9,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.45,0:00:01.35,Cap,,0,0,0,,{\pos(540,1790)\q0}{\c&H4AC9FF&}SAGRES. {\c&H968278&}A {\c&H968278&}60-second {\c&H968278&}film, {\c&H968278&}made {\c&H968278&}entirely {\c&H968278&}in {\c&H968278&}code.
+Dialogue: 2,0:00:01.35,0:00:01.60,Cap,,0,0,0,,{\pos(540,1790)\q0}{\c&HF7F1EE&}SAGRES. {\c&H4AC9FF&}A {\c&H968278&}60-second {\c&H968278&}film, {\c&H968278&}made {\c&H968278&}entirely {\c&H968278&}in {\c&H968278&}code.
+Dialogue: 2,0:00:01.60,0:00:02.52,Cap,,0,0,0,,{\pos(540,1790)\q0}{\c&HF7F1EE&}SAGRES. {\c&HF7F1EE&}A {\c&H4AC9FF&}60-second {\c&H968278&}film, {\c&H968278&}made {\c&H968278&}entirely {\c&H968278&}in {\c&H968278&}code.
+Dialogue: 2,0:00:02.52,0:00:03.10,Cap,,0,0,0,,{\pos(540,1790)\q0}{\c&HF7F1EE&}SAGRES. {\c&HF7F1EE&}A {\c&HF7F1EE&}60-second {\c&H4AC9FF&}film, {\c&H968278&}made {\c&H968278&}entirely {\c&H968278&}in {\c&H968278&}code.
+Dialogue: 2,0:00:03.10,0:00:03.60,Cap,,0,0,0,,{\pos(540,1790)\q0}{\c&HF7F1EE&}SAGRES. {\c&HF7F1EE&}A {\c&HF7F1EE&}60-second {\c&HF7F1EE&}film, {\c&H4AC9FF&}made {\c&H968278&}entirely {\c&H968278&}in {\c&H968278&}code.
+Dialogue: 2,0:00:03.60,0:00:04.43,Cap,,0,0,0,,{\pos(540,1790)\q0}{\c&HF7F1EE&}SAGRES. {\c&HF7F1EE&}A {\c&HF7F1EE&}60-second {\c&HF7F1EE&}film, {\c&HF7F1EE&}made {\c&H4AC9FF&}entirely {\c&H968278&}in {\c&H968278&}code.
+Dialogue: 2,0:00:04.43,0:00:04.76,Cap,,0,0,0,,{\pos(540,1790)\q0}{\c&HF7F1EE&}SAGRES. {\c&HF7F1EE&}A {\c&HF7F1EE&}60-second {\c&HF7F1EE&}film, {\c&HF7F1EE&}made {\c&HF7F1EE&}entirely {\c&H4AC9FF&}in {\c&H968278&}code.
+Dialogue: 2,0:00:04.76,0:00:05.85,Cap,,0,0,0,,{\pos(540,1790)\q0}{\c&HF7F1EE&}SAGRES. {\c&HF7F1EE&}A {\c&HF7F1EE&}60-second {\c&HF7F1EE&}film, {\c&HF7F1EE&}made {\c&HF7F1EE&}entirely {\c&HF7F1EE&}in {\c&H4AC9FF&}code.
+Dialogue: 2,0:00:07.35,0:00:07.90,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Seventeen {\c&H968278&}years {\c&H968278&}ago, {\c&H968278&}Portugal's {\c&H968278&}station {\c&H968278&}on {\c&H968278&}Mars {\c&H968278&}went {\c&H968278&}silent.
+Dialogue: 2,0:00:07.90,0:00:08.26,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&H4AC9FF&}years {\c&H968278&}ago, {\c&H968278&}Portugal's {\c&H968278&}station {\c&H968278&}on {\c&H968278&}Mars {\c&H968278&}went {\c&H968278&}silent.
+Dialogue: 2,0:00:08.26,0:00:08.74,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years {\c&H4AC9FF&}ago, {\c&H968278&}Portugal's {\c&H968278&}station {\c&H968278&}on {\c&H968278&}Mars {\c&H968278&}went {\c&H968278&}silent.
+Dialogue: 2,0:00:08.74,0:00:09.48,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years {\c&HF7F1EE&}ago, {\c&H4AC9FF&}Portugal's {\c&H968278&}station {\c&H968278&}on {\c&H968278&}Mars {\c&H968278&}went {\c&H968278&}silent.
+Dialogue: 2,0:00:09.48,0:00:09.88,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years {\c&HF7F1EE&}ago, {\c&HF7F1EE&}Portugal's {\c&H4AC9FF&}station {\c&H968278&}on {\c&H968278&}Mars {\c&H968278&}went {\c&H968278&}silent.
+Dialogue: 2,0:00:09.88,0:00:10.22,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years {\c&HF7F1EE&}ago, {\c&HF7F1EE&}Portugal's {\c&HF7F1EE&}station {\c&H4AC9FF&}on {\c&H968278&}Mars {\c&H968278&}went {\c&H968278&}silent.
+Dialogue: 2,0:00:10.22,0:00:10.50,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years {\c&HF7F1EE&}ago, {\c&HF7F1EE&}Portugal's {\c&HF7F1EE&}station {\c&HF7F1EE&}on {\c&H4AC9FF&}Mars {\c&H968278&}went {\c&H968278&}silent.
+Dialogue: 2,0:00:10.50,0:00:10.76,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years {\c&HF7F1EE&}ago, {\c&HF7F1EE&}Portugal's {\c&HF7F1EE&}station {\c&HF7F1EE&}on {\c&HF7F1EE&}Mars {\c&H4AC9FF&}went {\c&H968278&}silent.
+Dialogue: 2,0:00:10.76,0:00:12.10,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years {\c&HF7F1EE&}ago, {\c&HF7F1EE&}Portugal's {\c&HF7F1EE&}station {\c&HF7F1EE&}on {\c&HF7F1EE&}Mars {\c&HF7F1EE&}went {\c&H4AC9FF&}silent.
+Dialogue: 2,0:00:12.75,0:00:13.08,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}So {\c&H968278&}Portugal {\c&H968278&}sent {\c&H968278&}its {\c&H968278&}finest {\c&H968278&}investigator.
+Dialogue: 2,0:00:13.08,0:00:13.54,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}So {\c&H4AC9FF&}Portugal {\c&H968278&}sent {\c&H968278&}its {\c&H968278&}finest {\c&H968278&}investigator.
+Dialogue: 2,0:00:13.54,0:00:13.98,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}So {\c&HF7F1EE&}Portugal {\c&H4AC9FF&}sent {\c&H968278&}its {\c&H968278&}finest {\c&H968278&}investigator.
+Dialogue: 2,0:00:13.98,0:00:14.30,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}So {\c&HF7F1EE&}Portugal {\c&HF7F1EE&}sent {\c&H4AC9FF&}its {\c&H968278&}finest {\c&H968278&}investigator.
+Dialogue: 2,0:00:14.30,0:00:14.68,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}So {\c&HF7F1EE&}Portugal {\c&HF7F1EE&}sent {\c&HF7F1EE&}its {\c&H4AC9FF&}finest {\c&H968278&}investigator.
+Dialogue: 2,0:00:14.68,0:00:16.39,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}So {\c&HF7F1EE&}Portugal {\c&HF7F1EE&}sent {\c&HF7F1EE&}its {\c&HF7F1EE&}finest {\c&H4AC9FF&}investigator.
+Dialogue: 2,0:00:16.00,0:00:16.23,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}The {\c&H968278&}Galo {\c&H968278&}de {\c&H968278&}Barcelos.
+Dialogue: 2,0:00:16.23,0:00:16.67,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&H4AC9FF&}Galo {\c&H968278&}de {\c&H968278&}Barcelos.
+Dialogue: 2,0:00:16.67,0:00:16.77,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&HF7F1EE&}Galo {\c&H4AC9FF&}de {\c&H968278&}Barcelos.
+Dialogue: 2,0:00:16.77,0:00:18.07,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&HF7F1EE&}Galo {\c&HF7F1EE&}de {\c&H4AC9FF&}Barcelos.
+Dialogue: 2,0:00:18.85,0:00:19.10,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}The {\c&H968278&}first {\c&H968278&}clue {\c&H968278&}was {\c&H968278&}hard {\c&H968278&}to {\c&H968278&}miss.
+Dialogue: 2,0:00:19.10,0:00:19.42,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&H4AC9FF&}first {\c&H968278&}clue {\c&H968278&}was {\c&H968278&}hard {\c&H968278&}to {\c&H968278&}miss.
+Dialogue: 2,0:00:19.42,0:00:19.76,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&HF7F1EE&}first {\c&H4AC9FF&}clue {\c&H968278&}was {\c&H968278&}hard {\c&H968278&}to {\c&H968278&}miss.
+Dialogue: 2,0:00:19.76,0:00:20.00,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&HF7F1EE&}first {\c&HF7F1EE&}clue {\c&H4AC9FF&}was {\c&H968278&}hard {\c&H968278&}to {\c&H968278&}miss.
+Dialogue: 2,0:00:20.00,0:00:20.28,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&HF7F1EE&}first {\c&HF7F1EE&}clue {\c&HF7F1EE&}was {\c&H4AC9FF&}hard {\c&H968278&}to {\c&H968278&}miss.
+Dialogue: 2,0:00:20.28,0:00:20.56,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&HF7F1EE&}first {\c&HF7F1EE&}clue {\c&HF7F1EE&}was {\c&HF7F1EE&}hard {\c&H4AC9FF&}to {\c&H968278&}miss.
+Dialogue: 2,0:00:20.56,0:00:21.53,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}The {\c&HF7F1EE&}first {\c&HF7F1EE&}clue {\c&HF7F1EE&}was {\c&HF7F1EE&}hard {\c&HF7F1EE&}to {\c&H4AC9FF&}miss.
+Dialogue: 2,0:00:25.25,0:00:25.66,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Mission {\c&H968278&}control {\c&H968278&}had {\c&H968278&}written {\c&H968278&}the {\c&H968278&}station {\c&H968278&}off.
+Dialogue: 2,0:00:25.66,0:00:26.16,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Mission {\c&H4AC9FF&}control {\c&H968278&}had {\c&H968278&}written {\c&H968278&}the {\c&H968278&}station {\c&H968278&}off.
+Dialogue: 2,0:00:26.16,0:00:26.46,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Mission {\c&HF7F1EE&}control {\c&H4AC9FF&}had {\c&H968278&}written {\c&H968278&}the {\c&H968278&}station {\c&H968278&}off.
+Dialogue: 2,0:00:26.46,0:00:26.80,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Mission {\c&HF7F1EE&}control {\c&HF7F1EE&}had {\c&H4AC9FF&}written {\c&H968278&}the {\c&H968278&}station {\c&H968278&}off.
+Dialogue: 2,0:00:26.80,0:00:26.98,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Mission {\c&HF7F1EE&}control {\c&HF7F1EE&}had {\c&HF7F1EE&}written {\c&H4AC9FF&}the {\c&H968278&}station {\c&H968278&}off.
+Dialogue: 2,0:00:26.98,0:00:27.32,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Mission {\c&HF7F1EE&}control {\c&HF7F1EE&}had {\c&HF7F1EE&}written {\c&HF7F1EE&}the {\c&H4AC9FF&}station {\c&H968278&}off.
+Dialogue: 2,0:00:27.32,0:00:28.42,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Mission {\c&HF7F1EE&}control {\c&HF7F1EE&}had {\c&HF7F1EE&}written {\c&HF7F1EE&}the {\c&HF7F1EE&}station {\c&H4AC9FF&}off.
+Dialogue: 2,0:00:29.35,0:00:29.72,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Then {\c&H968278&}we {\c&H968278&}read {\c&H968278&}the {\c&H968278&}door.
+Dialogue: 2,0:00:29.72,0:00:29.94,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Then {\c&H4AC9FF&}we {\c&H968278&}read {\c&H968278&}the {\c&H968278&}door.
+Dialogue: 2,0:00:29.94,0:00:30.24,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Then {\c&HF7F1EE&}we {\c&H4AC9FF&}read {\c&H968278&}the {\c&H968278&}door.
+Dialogue: 2,0:00:30.24,0:00:30.42,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Then {\c&HF7F1EE&}we {\c&HF7F1EE&}read {\c&H4AC9FF&}the {\c&H968278&}door.
+Dialogue: 2,0:00:30.42,0:00:31.28,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Then {\c&HF7F1EE&}we {\c&HF7F1EE&}read {\c&HF7F1EE&}the {\c&H4AC9FF&}door.
+Dialogue: 2,0:00:30.85,0:00:31.40,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Fui {\c&H968278&}ao {\c&H968278&}café. {\c&H968278&}Volto {\c&H968278&}já!
+Dialogue: 2,0:00:31.40,0:00:31.72,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Fui {\c&H4AC9FF&}ao {\c&H968278&}café. {\c&H968278&}Volto {\c&H968278&}já!
+Dialogue: 2,0:00:31.72,0:00:32.28,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Fui {\c&HF7F1EE&}ao {\c&H4AC9FF&}café. {\c&H968278&}Volto {\c&H968278&}já!
+Dialogue: 2,0:00:32.28,0:00:32.84,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Fui {\c&HF7F1EE&}ao {\c&HF7F1EE&}café. {\c&H4AC9FF&}Volto {\c&H968278&}já!
+Dialogue: 2,0:00:32.84,0:00:33.74,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Fui {\c&HF7F1EE&}ao {\c&HF7F1EE&}café. {\c&HF7F1EE&}Volto {\c&H4AC9FF&}já!
+Dialogue: 2,0:00:33.35,0:00:33.64,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Gone {\c&H968278&}for {\c&H968278&}coffee. {\c&H968278&}Back {\c&H968278&}soon.
+Dialogue: 2,0:00:33.64,0:00:33.88,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Gone {\c&H4AC9FF&}for {\c&H968278&}coffee. {\c&H968278&}Back {\c&H968278&}soon.
+Dialogue: 2,0:00:33.88,0:00:35.04,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Gone {\c&HF7F1EE&}for {\c&H4AC9FF&}coffee. {\c&H968278&}Back {\c&H968278&}soon.
+Dialogue: 2,0:00:35.04,0:00:35.34,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Gone {\c&HF7F1EE&}for {\c&HF7F1EE&}coffee. {\c&H4AC9FF&}Back {\c&H968278&}soon.
+Dialogue: 2,0:00:35.34,0:00:36.46,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Gone {\c&HF7F1EE&}for {\c&HF7F1EE&}coffee. {\c&HF7F1EE&}Back {\c&H4AC9FF&}soon.
+Dialogue: 2,0:00:36.25,0:00:36.90,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Inside, {\c&H968278&}the {\c&H968278&}whole {\c&H968278&}crew. {\c&H968278&}Alive {\c&H968278&}and {\c&H968278&}well.
+Dialogue: 2,0:00:36.90,0:00:37.26,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Inside, {\c&H4AC9FF&}the {\c&H968278&}whole {\c&H968278&}crew. {\c&H968278&}Alive {\c&H968278&}and {\c&H968278&}well.
+Dialogue: 2,0:00:37.26,0:00:37.52,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Inside, {\c&HF7F1EE&}the {\c&H4AC9FF&}whole {\c&H968278&}crew. {\c&H968278&}Alive {\c&H968278&}and {\c&H968278&}well.
+Dialogue: 2,0:00:37.52,0:00:38.70,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Inside, {\c&HF7F1EE&}the {\c&HF7F1EE&}whole {\c&H4AC9FF&}crew. {\c&H968278&}Alive {\c&H968278&}and {\c&H968278&}well.
+Dialogue: 2,0:00:38.70,0:00:39.12,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Inside, {\c&HF7F1EE&}the {\c&HF7F1EE&}whole {\c&HF7F1EE&}crew. {\c&H4AC9FF&}Alive {\c&H968278&}and {\c&H968278&}well.
+Dialogue: 2,0:00:39.12,0:00:39.52,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Inside, {\c&HF7F1EE&}the {\c&HF7F1EE&}whole {\c&HF7F1EE&}crew. {\c&HF7F1EE&}Alive {\c&H4AC9FF&}and {\c&H968278&}well.
+Dialogue: 2,0:00:39.52,0:00:40.42,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Inside, {\c&HF7F1EE&}the {\c&HF7F1EE&}whole {\c&HF7F1EE&}crew. {\c&HF7F1EE&}Alive {\c&HF7F1EE&}and {\c&H4AC9FF&}well.
+Dialogue: 2,0:00:40.25,0:00:40.70,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Watching {\c&H968278&}Benfica {\c&H968278&}against {\c&H968278&}Porto.
+Dialogue: 2,0:00:40.70,0:00:41.36,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Watching {\c&H4AC9FF&}Benfica {\c&H968278&}against {\c&H968278&}Porto.
+Dialogue: 2,0:00:41.36,0:00:41.76,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Watching {\c&HF7F1EE&}Benfica {\c&H4AC9FF&}against {\c&H968278&}Porto.
+Dialogue: 2,0:00:41.76,0:00:42.98,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Watching {\c&HF7F1EE&}Benfica {\c&HF7F1EE&}against {\c&H4AC9FF&}Porto.
+Dialogue: 2,0:00:45.45,0:00:45.87,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Our {\c&H968278&}investigator {\c&H968278&}ordered {\c&H968278&}a {\c&H968278&}bica, {\c&H968278&}and {\c&H968278&}a {\c&H968278&}pastel {\c&H968278&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:45.87,0:00:46.61,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&H4AC9FF&}investigator {\c&H968278&}ordered {\c&H968278&}a {\c&H968278&}bica, {\c&H968278&}and {\c&H968278&}a {\c&H968278&}pastel {\c&H968278&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:46.61,0:00:47.09,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&HF7F1EE&}investigator {\c&H4AC9FF&}ordered {\c&H968278&}a {\c&H968278&}bica, {\c&H968278&}and {\c&H968278&}a {\c&H968278&}pastel {\c&H968278&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:47.09,0:00:47.25,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&HF7F1EE&}investigator {\c&HF7F1EE&}ordered {\c&H4AC9FF&}a {\c&H968278&}bica, {\c&H968278&}and {\c&H968278&}a {\c&H968278&}pastel {\c&H968278&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:47.25,0:00:47.62,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&HF7F1EE&}investigator {\c&HF7F1EE&}ordered {\c&HF7F1EE&}a {\c&H4AC9FF&}bica, {\c&H968278&}and {\c&H968278&}a {\c&H968278&}pastel {\c&H968278&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:47.62,0:00:47.89,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&HF7F1EE&}investigator {\c&HF7F1EE&}ordered {\c&HF7F1EE&}a {\c&HF7F1EE&}bica, {\c&H4AC9FF&}and {\c&H968278&}a {\c&H968278&}pastel {\c&H968278&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:47.89,0:00:48.05,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&HF7F1EE&}investigator {\c&HF7F1EE&}ordered {\c&HF7F1EE&}a {\c&HF7F1EE&}bica, {\c&HF7F1EE&}and {\c&H4AC9FF&}a {\c&H968278&}pastel {\c&H968278&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:48.05,0:00:48.48,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&HF7F1EE&}investigator {\c&HF7F1EE&}ordered {\c&HF7F1EE&}a {\c&HF7F1EE&}bica, {\c&HF7F1EE&}and {\c&HF7F1EE&}a {\c&H4AC9FF&}pastel {\c&H968278&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:48.48,0:00:48.69,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&HF7F1EE&}investigator {\c&HF7F1EE&}ordered {\c&HF7F1EE&}a {\c&HF7F1EE&}bica, {\c&HF7F1EE&}and {\c&HF7F1EE&}a {\c&HF7F1EE&}pastel {\c&H4AC9FF&}de {\c&H968278&}nata.
+Dialogue: 2,0:00:48.69,0:00:49.56,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Our {\c&HF7F1EE&}investigator {\c&HF7F1EE&}ordered {\c&HF7F1EE&}a {\c&HF7F1EE&}bica, {\c&HF7F1EE&}and {\c&HF7F1EE&}a {\c&HF7F1EE&}pastel {\c&HF7F1EE&}de {\c&H4AC9FF&}nata.
+Dialogue: 2,0:00:51.85,0:00:52.10,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}We {\c&H968278&}asked {\c&H968278&}the {\c&H968278&}captain {\c&H968278&}why {\c&H968278&}nobody {\c&H968278&}had {\c&H968278&}answered {\c&H968278&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:52.10,0:00:52.38,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&H4AC9FF&}asked {\c&H968278&}the {\c&H968278&}captain {\c&H968278&}why {\c&H968278&}nobody {\c&H968278&}had {\c&H968278&}answered {\c&H968278&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:52.38,0:00:52.66,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&HF7F1EE&}asked {\c&H4AC9FF&}the {\c&H968278&}captain {\c&H968278&}why {\c&H968278&}nobody {\c&H968278&}had {\c&H968278&}answered {\c&H968278&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:52.66,0:00:53.00,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&HF7F1EE&}asked {\c&HF7F1EE&}the {\c&H4AC9FF&}captain {\c&H968278&}why {\c&H968278&}nobody {\c&H968278&}had {\c&H968278&}answered {\c&H968278&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:53.00,0:00:53.34,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&HF7F1EE&}asked {\c&HF7F1EE&}the {\c&HF7F1EE&}captain {\c&H4AC9FF&}why {\c&H968278&}nobody {\c&H968278&}had {\c&H968278&}answered {\c&H968278&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:53.34,0:00:53.78,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&HF7F1EE&}asked {\c&HF7F1EE&}the {\c&HF7F1EE&}captain {\c&HF7F1EE&}why {\c&H4AC9FF&}nobody {\c&H968278&}had {\c&H968278&}answered {\c&H968278&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:53.78,0:00:54.10,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&HF7F1EE&}asked {\c&HF7F1EE&}the {\c&HF7F1EE&}captain {\c&HF7F1EE&}why {\c&HF7F1EE&}nobody {\c&H4AC9FF&}had {\c&H968278&}answered {\c&H968278&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:54.10,0:00:54.50,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&HF7F1EE&}asked {\c&HF7F1EE&}the {\c&HF7F1EE&}captain {\c&HF7F1EE&}why {\c&HF7F1EE&}nobody {\c&HF7F1EE&}had {\c&H4AC9FF&}answered {\c&H968278&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:54.50,0:00:54.70,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&HF7F1EE&}asked {\c&HF7F1EE&}the {\c&HF7F1EE&}captain {\c&HF7F1EE&}why {\c&HF7F1EE&}nobody {\c&HF7F1EE&}had {\c&HF7F1EE&}answered {\c&H4AC9FF&}the {\c&H968278&}radio.
+Dialogue: 2,0:00:54.70,0:00:55.85,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}We {\c&HF7F1EE&}asked {\c&HF7F1EE&}the {\c&HF7F1EE&}captain {\c&HF7F1EE&}why {\c&HF7F1EE&}nobody {\c&HF7F1EE&}had {\c&HF7F1EE&}answered {\c&HF7F1EE&}the {\c&H4AC9FF&}radio.
+Dialogue: 2,0:00:57.05,0:00:57.28,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}He {\c&H968278&}pointed {\c&H968278&}at {\c&H968278&}the {\c&H968278&}screen.
+Dialogue: 2,0:00:57.28,0:00:57.64,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}He {\c&H4AC9FF&}pointed {\c&H968278&}at {\c&H968278&}the {\c&H968278&}screen.
+Dialogue: 2,0:00:57.64,0:00:57.98,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}He {\c&HF7F1EE&}pointed {\c&H4AC9FF&}at {\c&H968278&}the {\c&H968278&}screen.
+Dialogue: 2,0:00:57.98,0:00:58.22,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}He {\c&HF7F1EE&}pointed {\c&HF7F1EE&}at {\c&H4AC9FF&}the {\c&H968278&}screen.
+Dialogue: 2,0:00:58.22,0:00:59.21,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}He {\c&HF7F1EE&}pointed {\c&HF7F1EE&}at {\c&HF7F1EE&}the {\c&H4AC9FF&}screen.
+Dialogue: 2,0:00:59.75,0:01:00.20,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}One {\c&H968278&}all, {\c&H968278&}ninety {\c&H968278&}plus {\c&H968278&}seven, {\c&H968278&}and {\c&H968278&}VAR {\c&H968278&}is {\c&H968278&}reviewing.
+Dialogue: 2,0:01:00.20,0:01:00.55,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}One {\c&H4AC9FF&}all, {\c&H968278&}ninety {\c&H968278&}plus {\c&H968278&}seven, {\c&H968278&}and {\c&H968278&}VAR {\c&H968278&}is {\c&H968278&}reviewing.
+Dialogue: 2,0:01:00.55,0:01:01.02,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}One {\c&HF7F1EE&}all, {\c&H4AC9FF&}ninety {\c&H968278&}plus {\c&H968278&}seven, {\c&H968278&}and {\c&H968278&}VAR {\c&H968278&}is {\c&H968278&}reviewing.
+Dialogue: 2,0:01:01.02,0:01:01.38,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}One {\c&HF7F1EE&}all, {\c&HF7F1EE&}ninety {\c&H4AC9FF&}plus {\c&H968278&}seven, {\c&H968278&}and {\c&H968278&}VAR {\c&H968278&}is {\c&H968278&}reviewing.
+Dialogue: 2,0:01:01.38,0:01:01.85,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}One {\c&HF7F1EE&}all, {\c&HF7F1EE&}ninety {\c&HF7F1EE&}plus {\c&H4AC9FF&}seven, {\c&H968278&}and {\c&H968278&}VAR {\c&H968278&}is {\c&H968278&}reviewing.
+Dialogue: 2,0:01:01.85,0:01:02.15,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}One {\c&HF7F1EE&}all, {\c&HF7F1EE&}ninety {\c&HF7F1EE&}plus {\c&HF7F1EE&}seven, {\c&H4AC9FF&}and {\c&H968278&}VAR {\c&H968278&}is {\c&H968278&}reviewing.
+Dialogue: 2,0:01:02.15,0:01:02.45,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}One {\c&HF7F1EE&}all, {\c&HF7F1EE&}ninety {\c&HF7F1EE&}plus {\c&HF7F1EE&}seven, {\c&HF7F1EE&}and {\c&H4AC9FF&}VAR {\c&H968278&}is {\c&H968278&}reviewing.
+Dialogue: 2,0:01:02.45,0:01:02.68,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}One {\c&HF7F1EE&}all, {\c&HF7F1EE&}ninety {\c&HF7F1EE&}plus {\c&HF7F1EE&}seven, {\c&HF7F1EE&}and {\c&HF7F1EE&}VAR {\c&H4AC9FF&}is {\c&H968278&}reviewing.
+Dialogue: 2,0:01:02.68,0:01:03.89,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}One {\c&HF7F1EE&}all, {\c&HF7F1EE&}ninety {\c&HF7F1EE&}plus {\c&HF7F1EE&}seven, {\c&HF7F1EE&}and {\c&HF7F1EE&}VAR {\c&HF7F1EE&}is {\c&H4AC9FF&}reviewing.
+Dialogue: 2,0:01:03.75,0:01:04.38,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&H4AC9FF&}Seventeen {\c&H968278&}years. {\c&H968278&}Still {\c&H968278&}checking.
+Dialogue: 2,0:01:04.38,0:01:05.88,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&H4AC9FF&}years. {\c&H968278&}Still {\c&H968278&}checking.
+Dialogue: 2,0:01:05.88,0:01:06.26,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years. {\c&H4AC9FF&}Still {\c&H968278&}checking.
+Dialogue: 2,0:01:06.26,0:01:07.42,Cap,,0,0,0,,{\pos(540,1410)\q0}{\c&HF7F1EE&}Seventeen {\c&HF7F1EE&}years. {\c&HF7F1EE&}Still {\c&H4AC9FF&}checking.
+Dialogue: 1,0:00:07.00,0:01:07.00,Lab,,0,0,0,,{\pos(70,70)}F-0042 · PROMPTUGAL.NEWS
+Dialogue: 1,0:00:07.00,0:01:07.00,Big,,0,0,0,,{\pos(70,110)\fs64\fnInter Black}SAGRES
+Dialogue: 1,0:00:07.00,0:01:07.00,Big,,0,0,0,,{\pos(70,190)\c&H4AC9FF&}17 Years of Silence
+Dialogue: 1,0:00:07.00,0:01:07.00,Lab,,0,0,0,,{\pos(70,280)}NOW SHOWING
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,330)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:07  Mars, 2186
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&H968278&}   0:13  The investigator
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&H968278&}   0:18  The first clue
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&H968278&}   0:24  The approach
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&H968278&}   0:31  Fui ao café
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&H968278&}   0:37  Café Sagres
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&H968278&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&H968278&}   0:45  A bica and a nata
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&H968278&}   0:52  The captain
+Dialogue: 1,0:00:07.00,0:00:13.00,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,370)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:13  The investigator
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&H968278&}   0:18  The first clue
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&H968278&}   0:24  The approach
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&H968278&}   0:31  Fui ao café
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&H968278&}   0:37  Café Sagres
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&H968278&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&H968278&}   0:45  A bica and a nata
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&H968278&}   0:52  The captain
+Dialogue: 1,0:00:13.00,0:00:18.50,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&HF7F1EE&}   0:13  The investigator
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,410)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:18  The first clue
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&H968278&}   0:24  The approach
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&H968278&}   0:31  Fui ao café
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&H968278&}   0:37  Café Sagres
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&H968278&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&H968278&}   0:45  A bica and a nata
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&H968278&}   0:52  The captain
+Dialogue: 1,0:00:18.50,0:00:24.00,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&HF7F1EE&}   0:13  The investigator
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&HF7F1EE&}   0:18  The first clue
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,450)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:24  The approach
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&H968278&}   0:31  Fui ao café
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&H968278&}   0:37  Café Sagres
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&H968278&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&H968278&}   0:45  A bica and a nata
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&H968278&}   0:52  The captain
+Dialogue: 1,0:00:24.00,0:00:31.00,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&HF7F1EE&}   0:13  The investigator
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&HF7F1EE&}   0:18  The first clue
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&HF7F1EE&}   0:24  The approach
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,490)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:31  Fui ao café
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&H968278&}   0:37  Café Sagres
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&H968278&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&H968278&}   0:45  A bica and a nata
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&H968278&}   0:52  The captain
+Dialogue: 1,0:00:31.00,0:00:37.00,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&HF7F1EE&}   0:13  The investigator
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&HF7F1EE&}   0:18  The first clue
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&HF7F1EE&}   0:24  The approach
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&HF7F1EE&}   0:31  Fui ao café
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,530)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:37  Café Sagres
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&H968278&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&H968278&}   0:45  A bica and a nata
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&H968278&}   0:52  The captain
+Dialogue: 1,0:00:37.00,0:00:40.50,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&HF7F1EE&}   0:13  The investigator
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&HF7F1EE&}   0:18  The first clue
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&HF7F1EE&}   0:24  The approach
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&HF7F1EE&}   0:31  Fui ao café
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&HF7F1EE&}   0:37  Café Sagres
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,570)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:40  Benfica v Porto
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&H968278&}   0:45  A bica and a nata
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&H968278&}   0:52  The captain
+Dialogue: 1,0:00:40.50,0:00:45.50,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&HF7F1EE&}   0:13  The investigator
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&HF7F1EE&}   0:18  The first clue
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&HF7F1EE&}   0:24  The approach
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&HF7F1EE&}   0:31  Fui ao café
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&HF7F1EE&}   0:37  Café Sagres
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&HF7F1EE&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,610)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:45  A bica and a nata
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&H968278&}   0:52  The captain
+Dialogue: 1,0:00:45.50,0:00:52.00,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&HF7F1EE&}   0:13  The investigator
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&HF7F1EE&}   0:18  The first clue
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&HF7F1EE&}   0:24  The approach
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&HF7F1EE&}   0:31  Fui ao café
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&HF7F1EE&}   0:37  Café Sagres
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&HF7F1EE&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&HF7F1EE&}   0:45  A bica and a nata
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,650)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:52  The captain
+Dialogue: 1,0:00:52.00,0:00:59.00,Chap,,0,0,0,,{\pos(70,690)\fnInter Medium\fs32\c&H968278&}   0:59  VAR
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,330)\fnInter Medium\fs32\c&HF7F1EE&}   0:07  Mars, 2186
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,370)\fnInter Medium\fs32\c&HF7F1EE&}   0:13  The investigator
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,410)\fnInter Medium\fs32\c&HF7F1EE&}   0:18  The first clue
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,450)\fnInter Medium\fs32\c&HF7F1EE&}   0:24  The approach
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,490)\fnInter Medium\fs32\c&HF7F1EE&}   0:31  Fui ao café
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,530)\fnInter Medium\fs32\c&HF7F1EE&}   0:37  Café Sagres
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,570)\fnInter Medium\fs32\c&HF7F1EE&}   0:40  Benfica v Porto
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,610)\fnInter Medium\fs32\c&HF7F1EE&}   0:45  A bica and a nata
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,650)\fnInter Medium\fs32\c&HF7F1EE&}   0:52  The captain
+Dialogue: 1,0:00:59.00,0:01:07.00,Chap,,0,0,0,,{\pos(70,690)\fnInter Bold\fs32\c&H4AC9FF&}▶ 0:59  VAR
+Dialogue: 1,0:00:07.00,0:01:07.00,Lab,,0,0,0,,{\pos(70,1780)\c&HB4A096&}Made in code by ChatGPT · new sound and captions by Claude agents
+Dialogue: 1,0:00:07.00,0:01:07.00,Stamp,,0,0,0,,{\pos(1010,1830)}F-0042 v0.1 · 2026-12-15 · draft

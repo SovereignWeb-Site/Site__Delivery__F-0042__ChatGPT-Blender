@@ -1,0 +1,578 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.32,
+  "text": "17 years ago, the Portuguese research station on Mars went silent.",
+  "words": [
+   [
+    0.0,
+    1.08,
+    " 17"
+   ],
+   [
+    1.08,
+    1.44,
+    " years"
+   ],
+   [
+    1.44,
+    1.88,
+    " ago,"
+   ],
+   [
+    2.14,
+    2.2,
+    " the"
+   ],
+   [
+    2.2,
+    2.62,
+    " Portuguese"
+   ],
+   [
+    2.62,
+    3.24,
+    " research"
+   ],
+   [
+    3.24,
+    3.92,
+    " station"
+   ],
+   [
+    3.92,
+    4.18,
+    " on"
+   ],
+   [
+    4.18,
+    4.5,
+    " Mars"
+   ],
+   [
+    4.5,
+    4.84,
+    " went"
+   ],
+   [
+    4.84,
+    5.32,
+    " silent."
+   ]
+  ]
+ },
+ {
+  "start": 6.02,
+  "end": 8.62,
+  "text": "No distress call, no sign of life.",
+  "words": [
+   [
+    6.02,
+    6.26,
+    " No"
+   ],
+   [
+    6.26,
+    6.76,
+    " distress"
+   ],
+   [
+    6.76,
+    7.18,
+    " call,"
+   ],
+   [
+    7.5,
+    7.64,
+    " no"
+   ],
+   [
+    7.64,
+    8.02,
+    " sign"
+   ],
+   [
+    8.02,
+    8.22,
+    " of"
+   ],
+   [
+    8.22,
+    8.62,
+    " life."
+   ]
+  ]
+ },
+ {
+  "start": 10.44,
+  "end": 12.64,
+  "text": "So we sent our finest investigator.",
+  "words": [
+   [
+    10.44,
+    10.8,
+    " So"
+   ],
+   [
+    10.8,
+    11.0,
+    " we"
+   ],
+   [
+    11.0,
+    11.2,
+    " sent"
+   ],
+   [
+    11.2,
+    11.42,
+    " our"
+   ],
+   [
+    11.42,
+    11.86,
+    " finest"
+   ],
+   [
+    11.86,
+    12.64,
+    " investigator."
+   ]
+  ]
+ },
+ {
+  "start": 14.22,
+  "end": 16.56,
+  "text": "He picked up the trail almost immediately.",
+  "words": [
+   [
+    14.22,
+    14.5,
+    " He"
+   ],
+   [
+    14.5,
+    14.74,
+    " picked"
+   ],
+   [
+    14.74,
+    14.94,
+    " up"
+   ],
+   [
+    14.94,
+    15.1,
+    " the"
+   ],
+   [
+    15.1,
+    15.42,
+    " trail"
+   ],
+   [
+    15.42,
+    15.88,
+    " almost"
+   ],
+   [
+    15.88,
+    16.56,
+    " immediately."
+   ]
+  ]
+ },
+ {
+  "start": 18.44,
+  "end": 21.1,
+  "text": "Mission Control had declared the station abandoned.",
+  "words": [
+   [
+    18.44,
+    18.8,
+    " Mission"
+   ],
+   [
+    18.8,
+    19.24,
+    " Control"
+   ],
+   [
+    19.24,
+    19.5,
+    " had"
+   ],
+   [
+    19.5,
+    19.82,
+    " declared"
+   ],
+   [
+    19.82,
+    20.06,
+    " the"
+   ],
+   [
+    20.06,
+    20.48,
+    " station"
+   ],
+   [
+    20.48,
+    21.1,
+    " abandoned."
+   ]
+  ]
+ },
+ {
+  "start": 22.64,
+  "end": 25.9,
+  "text": "Then we read the message, born for coffee, back soon.",
+  "words": [
+   [
+    22.64,
+    22.92,
+    " Then"
+   ],
+   [
+    22.92,
+    23.12,
+    " we"
+   ],
+   [
+    23.12,
+    23.34,
+    " read"
+   ],
+   [
+    23.34,
+    23.5,
+    " the"
+   ],
+   [
+    23.5,
+    23.9,
+    " message,"
+   ],
+   [
+    24.3,
+    24.36,
+    " born"
+   ],
+   [
+    24.36,
+    24.62,
+    " for"
+   ],
+   [
+    24.62,
+    24.98,
+    " coffee,"
+   ],
+   [
+    25.24,
+    25.52,
+    " back"
+   ],
+   [
+    25.52,
+    25.9,
+    " soon."
+   ]
+  ]
+ },
+ {
+  "start": 28.819999999999993,
+  "end": 31.48,
+  "text": "Inside, we found the entire crew.",
+  "words": [
+   [
+    28.819999999999993,
+    29.58,
+    " Inside,"
+   ],
+   [
+    29.94,
+    30.08,
+    " we"
+   ],
+   [
+    30.08,
+    30.32,
+    " found"
+   ],
+   [
+    30.32,
+    30.56,
+    " the"
+   ],
+   [
+    30.56,
+    31.0,
+    " entire"
+   ],
+   [
+    31.0,
+    31.48,
+    " crew."
+   ]
+  ]
+ },
+ {
+  "start": 33.3,
+  "end": 36.1,
+  "text": "They were watching Benficop against Porto.",
+  "words": [
+   [
+    33.3,
+    33.58,
+    " They"
+   ],
+   [
+    33.58,
+    33.76,
+    " were"
+   ],
+   [
+    33.76,
+    34.28,
+    " watching"
+   ],
+   [
+    34.28,
+    34.98,
+    " Benficop"
+   ],
+   [
+    34.98,
+    35.48,
+    " against"
+   ],
+   [
+    35.48,
+    36.1,
+    " Porto."
+   ]
+  ]
+ },
+ {
+  "start": 38.16,
+  "end": 42.48,
+  "text": "Our investigator ordered a beacop and a Portuguese custard tart.",
+  "words": [
+   [
+    38.16,
+    38.78,
+    " Our"
+   ],
+   [
+    38.78,
+    39.44,
+    " investigator"
+   ],
+   [
+    39.44,
+    39.88,
+    " ordered"
+   ],
+   [
+    39.88,
+    40.12,
+    " a"
+   ],
+   [
+    40.12,
+    40.56,
+    " beacop"
+   ],
+   [
+    40.56,
+    40.88,
+    " and"
+   ],
+   [
+    40.88,
+    41.06,
+    " a"
+   ],
+   [
+    41.06,
+    41.52,
+    " Portuguese"
+   ],
+   [
+    41.52,
+    42.14,
+    " custard"
+   ],
+   [
+    42.14,
+    42.48,
+    " tart."
+   ]
+  ]
+ },
+ {
+  "start": 44.8,
+  "end": 47.92,
+  "text": "We asked the captain why nobody had answered the radio.",
+  "words": [
+   [
+    44.8,
+    45.14,
+    " We"
+   ],
+   [
+    45.14,
+    45.34,
+    " asked"
+   ],
+   [
+    45.34,
+    45.6,
+    " the"
+   ],
+   [
+    45.6,
+    45.84,
+    " captain"
+   ],
+   [
+    45.84,
+    46.3,
+    " why"
+   ],
+   [
+    46.3,
+    46.62,
+    " nobody"
+   ],
+   [
+    46.62,
+    47.0,
+    " had"
+   ],
+   [
+    47.0,
+    47.34,
+    " answered"
+   ],
+   [
+    47.34,
+    47.54,
+    " the"
+   ],
+   [
+    47.54,
+    47.92,
+    " radio."
+   ]
+  ]
+ },
+ {
+  "start": 49.9,
+  "end": 51.86,
+  "text": "He pointed to the television.",
+  "words": [
+   [
+    49.9,
+    50.66,
+    " He"
+   ],
+   [
+    50.66,
+    50.96,
+    " pointed"
+   ],
+   [
+    50.96,
+    51.28,
+    " to"
+   ],
+   [
+    51.28,
+    51.44,
+    " the"
+   ],
+   [
+    51.44,
+    51.86,
+    " television."
+   ]
+  ]
+ },
+ {
+  "start": 52.620000000000005,
+  "end": 55.5,
+  "text": "They were still waiting for the video referee.",
+  "words": [
+   [
+    52.620000000000005,
+    53.34,
+    " They"
+   ],
+   [
+    53.34,
+    53.6,
+    " were"
+   ],
+   [
+    53.6,
+    53.94,
+    " still"
+   ],
+   [
+    53.94,
+    54.3,
+    " waiting"
+   ],
+   [
+    54.3,
+    54.66,
+    " for"
+   ],
+   [
+    54.66,
+    54.78,
+    " the"
+   ],
+   [
+    54.78,
+    55.12,
+    " video"
+   ],
+   [
+    55.12,
+    55.5,
+    " referee."
+   ]
+  ]
+ },
+ {
+  "start": 57.22,
+  "end": 59.14,
+  "text": "17 years, still checking.",
+  "words": [
+   [
+    57.22,
+    57.58,
+    " 17"
+   ],
+   [
+    57.58,
+    58.02,
+    " years,"
+   ],
+   [
+    58.58,
+    58.76,
+    " still"
+   ],
+   [
+    58.76,
+    59.14,
+    " checking."
+   ]
+  ]
+ }
+]

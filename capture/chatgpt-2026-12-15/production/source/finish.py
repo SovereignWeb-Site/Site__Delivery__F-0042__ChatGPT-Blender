@@ -1,0 +1,5 @@
+s=open('hdpost.py').read().replace("'hd/'+str(i)","'pt/'+str(min(i,647))").replace('26.25','26.25')
+s=s.replace('(276,1137,59),(384,839,34),(492,359,83),(576,164,70)','(432,240,42)').replace('12.3<t<16 or 24.85<t<26.6','17.1<t<20.7').replace('45 if t<16 else 678','45').replace('Kepler-186f','Marte  /  Portugal').replace('WEATHER DISPATCH','BOLETIM DE MARTE').replace('SAGRES RESEARCH STATION','ESTAÇÃO SAGRES').replace('Abandoned 17 years ago','Abandonada há 17 anos').replace('if t<16 else','if t<22 else').replace('The first forecast in 17 years.','17 anos depois, ainda está no café.').replace("save('v'","save('ptshot'").replace('186,243,345,494,612','186,243,301,387,437,541,612')
+s=s.replace("label(576,166,'S A G R E S    /    0 1'","label(576,166,'M A R T E    /    S A G R E S'")
+s=s.replace("Marte  /  Portugal","Marte • Setor Português")
+open('ptpost.py','w').write(s)

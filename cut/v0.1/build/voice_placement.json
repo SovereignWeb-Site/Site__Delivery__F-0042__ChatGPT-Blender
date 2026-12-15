@@ -1,0 +1,114 @@
+[
+ {
+  "grp": "intro",
+  "i": 0,
+  "start": 0.6,
+  "end": 5.346854166666667,
+  "caption": "SAGRES. A 60-second film, made entirely in code."
+ },
+ {
+  "grp": "film",
+  "i": 0,
+  "start": 7.5,
+  "end": 11.5981875,
+  "caption": "Seventeen years ago, Portugal's station on Mars went silent."
+ },
+ {
+  "grp": "film",
+  "i": 1,
+  "start": 12.9,
+  "end": 15.891666666666667,
+  "caption": "So Portugal sent its finest investigator."
+ },
+ {
+  "grp": "film",
+  "i": 2,
+  "start": 16.15,
+  "end": 17.572374999999997,
+  "caption": "The Galo de Barcelos."
+ },
+ {
+  "grp": "film",
+  "i": 3,
+  "start": 19.0,
+  "end": 21.0255,
+  "caption": "The first clue was hard to miss."
+ },
+ {
+  "grp": "film",
+  "i": 4,
+  "start": 25.4,
+  "end": 27.922229166666664,
+  "caption": "Mission control had written the station off."
+ },
+ {
+  "grp": "film",
+  "i": 5,
+  "start": 29.5,
+  "end": 30.7845,
+  "caption": "Then we read the door."
+ },
+ {
+  "grp": "film",
+  "i": 6,
+  "start": 31.0,
+  "end": 33.23852083333333,
+  "caption": "Fui ao caf\u00e9. Volto j\u00e1!"
+ },
+ {
+  "grp": "film",
+  "i": 7,
+  "start": 33.5,
+  "end": 35.9615625,
+  "caption": "Gone for coffee. Back soon."
+ },
+ {
+  "grp": "film",
+  "i": 8,
+  "start": 36.4,
+  "end": 39.92422916666666,
+  "caption": "Inside, the whole crew. Alive and well."
+ },
+ {
+  "grp": "film",
+  "i": 9,
+  "start": 40.4,
+  "end": 42.477645833333334,
+  "caption": "Watching Benfica against Porto."
+ },
+ {
+  "grp": "film",
+  "i": 10,
+  "start": 45.6,
+  "end": 49.062958333333334,
+  "caption": "Our investigator ordered a bica, and a pastel de nata."
+ },
+ {
+  "grp": "film",
+  "i": 11,
+  "start": 52.0,
+  "end": 55.345729166666665,
+  "caption": "We asked the captain why nobody had answered the radio."
+ },
+ {
+  "grp": "film",
+  "i": 12,
+  "start": 57.2,
+  "end": 58.706500000000005,
+  "caption": "He pointed at the screen."
+ },
+ {
+  "grp": "film",
+  "i": 13,
+  "start": 59.9,
+  "end": 63.39266666666666,
+  "caption": "One all, ninety plus seven, and VAR is reviewing."
+ },
+ {
+  "grp": "film",
+  "i": 14,
+  "start": 63.9,
+  "end": 66.91583333333332,
+  "caption": "Seventeen years. Still checking."
+ }
+]
